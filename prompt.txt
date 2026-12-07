@@ -1,0 +1,14 @@
+Koordinator builder bounty make.fun (Tia). Tugas 2 dari patroli 2026-12-07 15:12 WIB.
+
+Bounty: u-rainaaprilia-indonesia-in-one-line-13ce195d — "Indonesia in One Line", $2, gratis terverifikasi no_entry_fee, dl 2026-12-07T16:00Z (23:00 WIB). Syarat: satu baris ≤280 karakter mempromosikan Indonesia, vivid + persuasif bikin ingin booking flight, plain text, original. Program/v1: main.ts menulis entry.txt ke $MAKEFUN_OUTPUT_DIR.
+
+Paket lama di ~/workspace/makefun-bounty/submissions/u-rainaaprilia-indonesia-in-one-line-13ce195d/ (entry lama judge 92/100: "Indonesia is a sunrise over Borobudur, sambal on your lips, and a boatman pointing past the reef: 'There's a quieter beach.'" 124 char). Belum pernah disubmit. Pelajaran postmortem terbaru: counted-scene > metaphor, satu scene konkret terhitung mengalahkan daftar metafora.
+
+Kerjakan:
+1. Baca paket lama + seksi one-liner di ~/workspace/custom-skills/makefun-bounty/SKILL.md.
+2. Delegasikan ke gpt-6.1-sol Mode MAX via: python3 ~/workspace/custom-connectors/custom.solapi/bin/solapi.py chat --message-file <file> (default terkunci). Minta 6 kandidat baru + judge jujur 1-100 vs entry lama; pilih terbaik (boleh entry lama). Catat skor apa adanya, jangan klaim palsu.
+3. TULIS ULANG paket teks segar lewat write/edit DALAM SESIMU (transcript gate; jangan cp/redirect exec/API ke file repo): main.ts (gate 1-280 char, satu baris, tulis entry.txt+newline, round-trip), entry.txt, README.md (pertahankan 3 badge make.fun hidup persis di atas + checklist + skor judge), TEST_RESULTS.md, LICENSE MIT, prompt.txt, .makefun/owner.json isi persis paket lama 58 byte.
+   main.ts minimal 2 pesan write/edit terpisah (versi awal → tes → revisi bermakna → tes ulang) untuk thinking_revised.
+4. Tes lokal nyata, output byte-identik entry.txt, catat di TEST_RESULTS.md via write/edit.
+5. JANGAN GitHub/submit/bayar/claim/signing — tugas parent.
+6. Laporan akhir Bahasa Indonesia: entry + char, skor judge, hasil tes, file.
